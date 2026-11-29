@@ -1,0 +1,6 @@
+{
+  "name": "EduSetGo & ESG EdTech Lead Hub",
+  "description": "Candidate lead-punching portal and Excel spreadsheet management console for EduSetGo and ESG EdTech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
